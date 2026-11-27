@@ -1,0 +1,8 @@
+node_modules/
+dist/
+secrets/
+projects/price-cache.json
+projects/history/
+*.log
+searxng/settings.yml
+.env
