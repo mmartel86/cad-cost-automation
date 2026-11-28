@@ -5,7 +5,7 @@
 ## Español
 
 Herramientas que uso para pasar de un modelo de Fusion 360 a una cotización con precios reales y trazables.
-Es el flujo detrás de [cnc-plasma-5x10](https://github.com/mmartel86/cnc-plasma-5x10) y [carbon-spoiler-mold-cam](https://github.com/mmartel86/carbon-spoiler-mold-cam).
+Es el flujo detrás de [cnc-plasma-5x10](https://github.com/mmartel86/cnc-plasma-5x10) y [carbon-spoiler-mold](https://github.com/mmartel86/carbon-spoiler-mold).
 
 ```
 Modelo Fusion 360 ──► fusion/ (geometría por script) ──► bom/ (explosión de insumos CSV)
